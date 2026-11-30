@@ -1,5 +1,5 @@
-# PCSS-Photovoltaic-Array-Fault-Diagnosis
-Official repository for our work on photovoltaic (PV) array fault diagnosis.
+# PCSS
+Official repository for our work on self-supervision photovoltaic (PV) array fault diagnosis.
 Status: The manuscript is currently under review.
 The source code and experimental configurations will be released upon acceptance/publication.
 
